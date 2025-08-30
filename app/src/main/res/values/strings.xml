@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Spotifies</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">843016426306-r9l3ihvfivc3pg0g5r47qafj18jd85ck.apps.googleusercontent.com</string>
+    <string name="sign_in_using_mail">Sign In Using Mail</string>
+    <string name="sign_in">Sign In</string>
+    <string name="login_using_phone_number">Login Using Phone Number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="login_usign_google">Login Usign Google</string>
+    <string name="enter_phone_number">Enter Phone Number</string>
+</resources>

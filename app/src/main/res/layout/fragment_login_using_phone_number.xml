@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    tools:context="com.example.spotifies.presentation.profile.LoginUsingPhoneNumber">
+    >
+
+    <EditText
+        android:id="@+id/enter_phone_number"
+        android:hint="@string/enter_phone_number"
+        android:inputType="phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLength="10"
+        android:layout_marginBottom="16dp"
+        android:visibility="visible"/>
+
+
+    <Button
+        android:id="@+id/send_otp_btn"
+        android:text="@string/send_otp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        />
+
+</LinearLayout>

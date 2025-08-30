@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "843016426306",
+    "project_id": "project12-99e3a",
+    "storage_bucket": "project12-99e3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843016426306:android:03458aefdf55b9226caedb",
+        "android_client_info": {
+          "package_name": "com.pro.spotifies"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "843016426306-r9l3ihvfivc3pg0g5r47qafj18jd85ck.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pro.spotifies",
+            "certificate_hash": "e3e4b7ab570a0aaab8fb4df4c6daed256b24e818"
+          }
+        },
+        {
+          "client_id": "843016426306-6cp46288e26ngu1s6pmljpe61d2o3d3m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLb3ZKCSYzG1VkCz0OEoaLWzypaekF6AQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "843016426306-6cp46288e26ngu1s6pmljpe61d2o3d3m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
